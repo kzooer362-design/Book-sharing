@@ -1,7 +1,14 @@
 {
   "year": 2026,
-  "updated": "2026-12-11",
+  "updated": "2026-12-26",
   "books": [
+    {
+      "id": "bmy4a5dk1",
+      "title": "大学",
+      "author": "佚名",
+      "intro": "四书之首，科举必备。",
+      "cover": "covers/bmy4a5dk1.jpg"
+    },
     {
       "id": "bmxiqso8j",
       "title": "我是猫",
